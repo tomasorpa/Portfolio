@@ -1,6 +1,6 @@
-/* DeveloperOS™ UI — webfonts
+/* DeveloperOS™ UI: webfonts
    Montserrat (titles), Poppins (body), JetBrains Mono (code).
-   All three are Google Fonts — served from the Google Fonts CDN,
+   All three are Google Fonts: served from the Google Fonts CDN,
    so no local binaries ship and no substitution was needed. */
 /**/
 /* cyrillic-ext */
@@ -9,7 +9,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/229af8a6-80b2-443d-9736-fabee177b2f7.woff2") format('woff2');
+  src: url("/fonts/153131f8-5bfb-4e8d-aa21-2c1373135fc3.woff2") format('woff2');
   unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 /* cyrillic */
@@ -18,7 +18,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/2413aa45-95b7-4e15-8d3c-c678d294434d.woff2") format('woff2');
+  src: url("/fonts/c802afb0-412a-4010-abb3-a953f3dfb943.woff2") format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 /* greek */
@@ -27,7 +27,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/8290b88f-84b0-40db-bd9d-3585fbd14b9c.woff2") format('woff2');
+  src: url("/fonts/f735c479-2173-4f8a-80d0-eb49cfe8915c.woff2") format('woff2');
   unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
 }
 /* vietnamese */
@@ -36,7 +36,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/0a14dfff-0dff-4eef-ab1b-3cad83a0d4e7.woff2") format('woff2');
+  src: url("/fonts/80cf6556-5c2b-4a1c-a9e0-5f388f8985a6.woff2") format('woff2');
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
@@ -45,7 +45,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/9561a14e-01c9-419c-96a7-184b4b81412a.woff2") format('woff2');
+  src: url("/fonts/bba50a6a-feab-4ea7-af2f-a2ffff4d33a4.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -54,7 +54,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/66810558-d617-46d6-b30b-30bf9d6bb780.woff2") format('woff2');
+  src: url("/fonts/1ab60c47-37c0-47fc-b1ae-4ebafb564621.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* cyrillic-ext */
@@ -63,7 +63,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/229af8a6-80b2-443d-9736-fabee177b2f7.woff2") format('woff2');
+  src: url("/fonts/153131f8-5bfb-4e8d-aa21-2c1373135fc3.woff2") format('woff2');
   unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 /* cyrillic */
@@ -72,7 +72,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/2413aa45-95b7-4e15-8d3c-c678d294434d.woff2") format('woff2');
+  src: url("/fonts/c802afb0-412a-4010-abb3-a953f3dfb943.woff2") format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 /* greek */
@@ -81,7 +81,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/8290b88f-84b0-40db-bd9d-3585fbd14b9c.woff2") format('woff2');
+  src: url("/fonts/f735c479-2173-4f8a-80d0-eb49cfe8915c.woff2") format('woff2');
   unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
 }
 /* vietnamese */
@@ -90,7 +90,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/0a14dfff-0dff-4eef-ab1b-3cad83a0d4e7.woff2") format('woff2');
+  src: url("/fonts/80cf6556-5c2b-4a1c-a9e0-5f388f8985a6.woff2") format('woff2');
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
@@ -99,7 +99,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/9561a14e-01c9-419c-96a7-184b4b81412a.woff2") format('woff2');
+  src: url("/fonts/bba50a6a-feab-4ea7-af2f-a2ffff4d33a4.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -108,7 +108,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/66810558-d617-46d6-b30b-30bf9d6bb780.woff2") format('woff2');
+  src: url("/fonts/1ab60c47-37c0-47fc-b1ae-4ebafb564621.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* cyrillic-ext */
@@ -117,7 +117,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/f970553f-4ff8-4331-a64e-acfd5937143c.woff2") format('woff2');
+  src: url("/fonts/55aca268-db3b-4748-bb10-e7b15a07a0d6.woff2") format('woff2');
   unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 /* cyrillic */
@@ -126,7 +126,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/78ca0485-fe21-448c-adb8-ce9e8ac45026.woff2") format('woff2');
+  src: url("/fonts/aa58abc3-ec1e-4090-9d6f-030bbb7be1fa.woff2") format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 /* vietnamese */
@@ -135,7 +135,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/d45c7b29-3a28-429d-881a-1dd3abed3270.woff2") format('woff2');
+  src: url("/fonts/76492347-dfef-4bd1-a58e-b3dac68aa2c7.woff2") format('woff2');
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
@@ -144,7 +144,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/2d5e3e89-d2f6-43ed-9e5b-754f15e0337e.woff2") format('woff2');
+  src: url("/fonts/9bec2f3d-d3ee-4d32-b4ba-874a4a3514e2.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -153,7 +153,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/c9436ce6-697d-4464-9dbc-3fec723a767e.woff2") format('woff2');
+  src: url("/fonts/5c67579b-a6d9-4244-9529-e0ba1a716c5c.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* cyrillic-ext */
@@ -162,7 +162,7 @@
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/f970553f-4ff8-4331-a64e-acfd5937143c.woff2") format('woff2');
+  src: url("/fonts/55aca268-db3b-4748-bb10-e7b15a07a0d6.woff2") format('woff2');
   unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 /* cyrillic */
@@ -171,7 +171,7 @@
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/78ca0485-fe21-448c-adb8-ce9e8ac45026.woff2") format('woff2');
+  src: url("/fonts/aa58abc3-ec1e-4090-9d6f-030bbb7be1fa.woff2") format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 /* vietnamese */
@@ -180,7 +180,7 @@
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/d45c7b29-3a28-429d-881a-1dd3abed3270.woff2") format('woff2');
+  src: url("/fonts/76492347-dfef-4bd1-a58e-b3dac68aa2c7.woff2") format('woff2');
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
@@ -189,7 +189,7 @@
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/2d5e3e89-d2f6-43ed-9e5b-754f15e0337e.woff2") format('woff2');
+  src: url("/fonts/9bec2f3d-d3ee-4d32-b4ba-874a4a3514e2.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -198,7 +198,7 @@
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/c9436ce6-697d-4464-9dbc-3fec723a767e.woff2") format('woff2');
+  src: url("/fonts/5c67579b-a6d9-4244-9529-e0ba1a716c5c.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* cyrillic-ext */
@@ -207,7 +207,7 @@
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("/fonts/f970553f-4ff8-4331-a64e-acfd5937143c.woff2") format('woff2');
+  src: url("/fonts/55aca268-db3b-4748-bb10-e7b15a07a0d6.woff2") format('woff2');
   unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 /* cyrillic */
@@ -216,7 +216,7 @@
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("/fonts/78ca0485-fe21-448c-adb8-ce9e8ac45026.woff2") format('woff2');
+  src: url("/fonts/aa58abc3-ec1e-4090-9d6f-030bbb7be1fa.woff2") format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 /* vietnamese */
@@ -225,7 +225,7 @@
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("/fonts/d45c7b29-3a28-429d-881a-1dd3abed3270.woff2") format('woff2');
+  src: url("/fonts/76492347-dfef-4bd1-a58e-b3dac68aa2c7.woff2") format('woff2');
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
@@ -234,7 +234,7 @@
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("/fonts/2d5e3e89-d2f6-43ed-9e5b-754f15e0337e.woff2") format('woff2');
+  src: url("/fonts/9bec2f3d-d3ee-4d32-b4ba-874a4a3514e2.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -243,7 +243,7 @@
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("/fonts/c9436ce6-697d-4464-9dbc-3fec723a767e.woff2") format('woff2');
+  src: url("/fonts/5c67579b-a6d9-4244-9529-e0ba1a716c5c.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* devanagari */
@@ -252,7 +252,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/fd292473-470c-4236-9afa-c824d813045b.woff2") format('woff2');
+  src: url("/fonts/19d01e9b-ee55-413e-baad-1eedec3beea9.woff2") format('woff2');
   unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
 }
 /* latin-ext */
@@ -261,7 +261,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/562eb634-c43e-4414-9678-ca2fbc59351c.woff2") format('woff2');
+  src: url("/fonts/a0fa4b95-70fc-4734-85bd-75bb1893de0d.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -270,7 +270,7 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/78e3bb04-711c-43a7-bf68-b274dd2bef1f.woff2") format('woff2');
+  src: url("/fonts/85481940-ad6b-417e-a5b5-0ffcba5c1800.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* devanagari */
@@ -279,7 +279,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/955d39e5-138e-466e-b319-a0dbc8a8718c.woff2") format('woff2');
+  src: url("/fonts/e7a63e3a-5839-4518-947d-2225d78e0f8c.woff2") format('woff2');
   unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
 }
 /* latin-ext */
@@ -288,7 +288,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/7987b3e8-0c83-4ac3-8d80-c45ba6b06469.woff2") format('woff2');
+  src: url("/fonts/5524f78b-46c1-4185-8035-3182cfd50366.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -297,7 +297,7 @@
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/543ba157-f41d-4acc-97bc-cef10215ebb4.woff2") format('woff2');
+  src: url("/fonts/5483f584-d5d6-40a1-91b5-d0b26ad04813.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* devanagari */
@@ -306,7 +306,7 @@
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/791c9270-4bd0-4163-bee4-3549d519df18.woff2") format('woff2');
+  src: url("/fonts/35cede69-ad59-4ab3-9873-5a0b0bd95241.woff2") format('woff2');
   unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
 }
 /* latin-ext */
@@ -315,7 +315,7 @@
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/c97af8e8-5d36-4abd-a91f-26e39d1a5c83.woff2") format('woff2');
+  src: url("/fonts/a048aeea-84dc-4cc0-8a12-8246bc24bb8b.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -324,16 +324,16 @@
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/50618f3a-d073-45f8-a090-423f6071ae53.woff2") format('woff2');
+  src: url("/fonts/16eec176-d93b-470c-9ba2-30c3513df461.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 /**/
 
 /* ============================================================
-   DeveloperOS™ UI — COLOR
+   DeveloperOS™ UI: COLOR
    Dark mode · single blue accent. Never hardcode a hex outside
-   this file. The level colours (lvl-1..5) are FUNCTIONAL — they
+   this file. The level colours (lvl-1..5) are FUNCTIONAL: they
    encode programme level 1–5 and are never decorative.
    ============================================================ */
 :root {
@@ -371,7 +371,7 @@
 
   /* ---------- functional colour ONLY (never decorative) ----------
      Levels 0–5 of the DeveloperOS™ programme. Do not introduce
-     new hues for anything else — tint the blue instead. */
+     new hues for anything else: tint the blue instead. */
   --lvl-0: #94a3b8;
   --lvl-1: #ef4444;
   --lvl-2: #f59e0b;
@@ -391,7 +391,7 @@
 }
 
 /* ============================================================
-   DeveloperOS™ UI — TYPE
+   DeveloperOS™ UI: TYPE
    Montserrat titles over Poppins body. Titles carry the paired
    tracking. All numbers use tabular-nums (set per-component).
    ============================================================ */
@@ -400,7 +400,7 @@
   --font-body:  "Poppins",    system-ui, -apple-system, sans-serif;
   --font-mono:  "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  /* type scale — titles use --font-title + the paired tracking */
+  /* type scale: titles use --font-title + the paired tracking */
   --fs-display: 40px;  --tr-display: -0.03em;  /* big figures */
   --fs-h1:      26px;  --tr-h1:      -0.02em;
   --fs-h2:      21px;  --tr-h2:      -0.02em;
@@ -414,7 +414,7 @@
 }
 
 /* ============================================================
-   DeveloperOS™ UI — SPACE & SHAPE
+   DeveloperOS™ UI: SPACE & SHAPE
    Radii 16 / 12 / 9. Panel padding 22×26. Grid gaps 16–18.
    Use ONLY the spacing scale below.
    ============================================================ */
@@ -440,7 +440,7 @@
 }
 
 /* ============================================================
-   DeveloperOS™ UI — ELEVATION & MOTION
+   DeveloperOS™ UI: ELEVATION & MOTION
    One shadow. Minimal motion: 0.15–0.18s ease for hover,
    0.5s cubic-bezier for a value changing. No bounce, scale, glow.
    ============================================================ */
@@ -457,7 +457,7 @@
 }
 
 /* ============================================================
-   DeveloperOS™ UI — RESET + BASE
+   DeveloperOS™ UI: RESET + BASE
    ============================================================ */
 * { box-sizing: border-box; }
 
@@ -490,7 +490,7 @@ a:hover { color: var(--primary); }
 }
 
 /* ============================================================
-   DeveloperOS™ UI — PRIMITIVE UTILITY LAYER (.dos-*)
+   DeveloperOS™ UI: PRIMITIVE UTILITY LAYER (.dos-*)
    The class layer the React components render into, and that
    plain-HTML consumers can use directly. Structure only —
    every value comes from the token files.
@@ -504,7 +504,7 @@ a:hover { color: var(--primary); }
   --border-accent:       color-mix(in srgb, var(--primary-light) 30%, transparent);
 }
 
-/* ---------- SHELL — the signature background. Every page gets this. ---------- */
+/* ---------- SHELL: the signature background. Every page gets this. ---------- */
 .dos-shell { position: relative; min-height: 100vh; }
 .dos-shell::before {
   content: "";
@@ -527,7 +527,7 @@ a:hover { color: var(--primary); }
 .dos-embed { padding: 0; max-width: none; min-height: 0; }
 .dos-embed.dos-shell::before { display: none; }
 
-/* ---------- PAGE HEAD — eyebrow / title / subtitle. Always this order. ---------- */
+/* ---------- PAGE HEAD: eyebrow / title / subtitle. Always this order. ---------- */
 .dos-pagehead { margin-bottom: var(--s-6); }
 .dos-eyebrow {
   font-size: var(--fs-xs);
@@ -549,10 +549,10 @@ a:hover { color: var(--primary); }
   color: var(--text-muted);
   font-size: var(--fs-sm);
   margin: 7px 0 0;
-  max-width: 640px;  /* measure cap — never let prose run full width */
+  max-width: 640px;  /* measure cap: never let prose run full width */
 }
 
-/* ---------- PANEL — the base container ---------- */
+/* ---------- PANEL: the base container ---------- */
 .dos-panel {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -585,7 +585,7 @@ a:hover { color: var(--primary); }
 .dos-row:last-child { border-bottom: none; }
 .dos-row:hover { background: var(--surface-hover); }
 
-/* ---------- CARD — the hover-lift variant ---------- */
+/* ---------- CARD: the hover-lift variant ---------- */
 .dos-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -608,7 +608,7 @@ a:hover { color: var(--primary); }
   transform: translateY(-2px);   /* 2px. Never more. */
 }
 
-/* ---------- ICON TILE — soft accent square. 28 / 34 / 46. ---------- */
+/* ---------- ICON TILE: soft accent square. 28 / 34 / 46. ---------- */
 .dos-icontile {
   flex-shrink: 0;
   width: 34px; height: 34px;
@@ -624,7 +624,7 @@ a:hover { color: var(--primary); }
 .dos-icontile--sm svg { width: 14px; height: 14px; }
 .dos-icontile--lg { width: 46px; height: 46px; border-radius: 13px; }
 .dos-icontile--lg svg { width: 22px; height: 22px; }
-/* level-tinted tiles — functional only */
+/* level-tinted tiles: functional only */
 .dos-icontile--1 { background: rgba(239,68,68,0.14);  border-color: rgba(239,68,68,0.30);  color: #fca5a5; }
 .dos-icontile--2 { background: rgba(245,158,11,0.14); border-color: rgba(245,158,11,0.30); color: #fcd34d; }
 .dos-icontile--3 { background: rgba(234,179,8,0.14);  border-color: rgba(234,179,8,0.30);  color: #fde047; }
@@ -742,7 +742,7 @@ a:hover { color: var(--primary); }
   box-shadow: var(--input-focus-ring);
 }
 
-/* ---------- PROGRESS — bar + ring ---------- */
+/* ---------- PROGRESS: bar + ring ---------- */
 .dos-bar {
   height: 6px;
   border-radius: 6px;
@@ -784,7 +784,7 @@ a:hover { color: var(--primary); }
 .dos-ring.complete .dos-ring-fill { stroke: var(--done); }
 .dos-ring.complete .dos-ring-text { color: var(--done); }
 
-/* ---------- FIGURE — big number stat ---------- */
+/* ---------- FIGURE: big number stat ---------- */
 .dos-figure { display: flex; align-items: baseline; gap: var(--s-3); flex-wrap: wrap; }
 .dos-figure-num {
   font-family: var(--font-title);
@@ -812,7 +812,7 @@ a:hover { color: var(--primary); }
   padding: 4px 11px;
 }
 
-/* ---------- COLLAPSE — grid-template-rows technique ---------- */
+/* ---------- COLLAPSE: grid-template-rows technique ---------- */
 .dos-collapse {
   display: grid;
   grid-template-rows: 1fr;
@@ -874,14 +874,14 @@ a:hover { color: var(--primary); }
 }
 .dos-banner svg { width: 18px; height: 18px; flex-shrink: 0; }
 
-/* ---------- DENSITY — one modifier, applied at the shell ---------- */
+/* ---------- DENSITY: one modifier, applied at the shell ---------- */
 .dos-compact .dos-panel { padding: var(--s-4) var(--s-5); }
 .dos-compact .dos-row   { padding: 13px var(--s-5); }
 .dos-compact .dos-card  { padding: var(--s-4); }
 .dos-compact .dos-grid  { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--s-3); }
 .dos-compact .dos-figure-num { font-size: 34px; }
 
-/* ---------- RESPONSIVE — two breakpoints only ---------- */
+/* ---------- RESPONSIVE: two breakpoints only ---------- */
 @media (max-width: 900px) {
   .dos-wrap { padding: var(--s-8) var(--s-5) 56px; }
   .dos-grid { grid-template-columns: 1fr; }
@@ -895,14 +895,14 @@ a:hover { color: var(--primary); }
 }
 
 /* ============================================================
-   DeveloperOS™ UI — design system entry point.
+   DeveloperOS™ UI: design system entry point.
    Consumers link this ONE file. Import order matters:
    fonts → tokens → base reset → primitive utility layer.
    ============================================================ */
 /**/
-/* DeveloperOS™ UI — webfonts
+/* DeveloperOS™ UI: webfonts
    Montserrat (titles), Poppins (body), JetBrains Mono (code).
-   All three are Google Fonts — served from the Google Fonts CDN,
+   All three are Google Fonts: served from the Google Fonts CDN,
    so no local binaries ship and no substitution was needed. */
 /**/
 /* cyrillic-ext */
@@ -911,7 +911,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/229af8a6-80b2-443d-9736-fabee177b2f7.woff2") format('woff2');
+  src: url("/fonts/153131f8-5bfb-4e8d-aa21-2c1373135fc3.woff2") format('woff2');
   unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 /* cyrillic */
@@ -920,7 +920,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/2413aa45-95b7-4e15-8d3c-c678d294434d.woff2") format('woff2');
+  src: url("/fonts/c802afb0-412a-4010-abb3-a953f3dfb943.woff2") format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 /* greek */
@@ -929,7 +929,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/8290b88f-84b0-40db-bd9d-3585fbd14b9c.woff2") format('woff2');
+  src: url("/fonts/f735c479-2173-4f8a-80d0-eb49cfe8915c.woff2") format('woff2');
   unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
 }
 /* vietnamese */
@@ -938,7 +938,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/0a14dfff-0dff-4eef-ab1b-3cad83a0d4e7.woff2") format('woff2');
+  src: url("/fonts/80cf6556-5c2b-4a1c-a9e0-5f388f8985a6.woff2") format('woff2');
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
@@ -947,7 +947,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/9561a14e-01c9-419c-96a7-184b4b81412a.woff2") format('woff2');
+  src: url("/fonts/bba50a6a-feab-4ea7-af2f-a2ffff4d33a4.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -956,7 +956,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/66810558-d617-46d6-b30b-30bf9d6bb780.woff2") format('woff2');
+  src: url("/fonts/1ab60c47-37c0-47fc-b1ae-4ebafb564621.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* cyrillic-ext */
@@ -965,7 +965,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/229af8a6-80b2-443d-9736-fabee177b2f7.woff2") format('woff2');
+  src: url("/fonts/153131f8-5bfb-4e8d-aa21-2c1373135fc3.woff2") format('woff2');
   unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 /* cyrillic */
@@ -974,7 +974,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/2413aa45-95b7-4e15-8d3c-c678d294434d.woff2") format('woff2');
+  src: url("/fonts/c802afb0-412a-4010-abb3-a953f3dfb943.woff2") format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 /* greek */
@@ -983,7 +983,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/8290b88f-84b0-40db-bd9d-3585fbd14b9c.woff2") format('woff2');
+  src: url("/fonts/f735c479-2173-4f8a-80d0-eb49cfe8915c.woff2") format('woff2');
   unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
 }
 /* vietnamese */
@@ -992,7 +992,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/0a14dfff-0dff-4eef-ab1b-3cad83a0d4e7.woff2") format('woff2');
+  src: url("/fonts/80cf6556-5c2b-4a1c-a9e0-5f388f8985a6.woff2") format('woff2');
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
@@ -1001,7 +1001,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/9561a14e-01c9-419c-96a7-184b4b81412a.woff2") format('woff2');
+  src: url("/fonts/bba50a6a-feab-4ea7-af2f-a2ffff4d33a4.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -1010,7 +1010,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/66810558-d617-46d6-b30b-30bf9d6bb780.woff2") format('woff2');
+  src: url("/fonts/1ab60c47-37c0-47fc-b1ae-4ebafb564621.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* cyrillic-ext */
@@ -1019,7 +1019,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/f970553f-4ff8-4331-a64e-acfd5937143c.woff2") format('woff2');
+  src: url("/fonts/55aca268-db3b-4748-bb10-e7b15a07a0d6.woff2") format('woff2');
   unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 /* cyrillic */
@@ -1028,7 +1028,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/78ca0485-fe21-448c-adb8-ce9e8ac45026.woff2") format('woff2');
+  src: url("/fonts/aa58abc3-ec1e-4090-9d6f-030bbb7be1fa.woff2") format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 /* vietnamese */
@@ -1037,7 +1037,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/d45c7b29-3a28-429d-881a-1dd3abed3270.woff2") format('woff2');
+  src: url("/fonts/76492347-dfef-4bd1-a58e-b3dac68aa2c7.woff2") format('woff2');
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
@@ -1046,7 +1046,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/2d5e3e89-d2f6-43ed-9e5b-754f15e0337e.woff2") format('woff2');
+  src: url("/fonts/9bec2f3d-d3ee-4d32-b4ba-874a4a3514e2.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -1055,7 +1055,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/c9436ce6-697d-4464-9dbc-3fec723a767e.woff2") format('woff2');
+  src: url("/fonts/5c67579b-a6d9-4244-9529-e0ba1a716c5c.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* cyrillic-ext */
@@ -1064,7 +1064,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/f970553f-4ff8-4331-a64e-acfd5937143c.woff2") format('woff2');
+  src: url("/fonts/55aca268-db3b-4748-bb10-e7b15a07a0d6.woff2") format('woff2');
   unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 /* cyrillic */
@@ -1073,7 +1073,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/78ca0485-fe21-448c-adb8-ce9e8ac45026.woff2") format('woff2');
+  src: url("/fonts/aa58abc3-ec1e-4090-9d6f-030bbb7be1fa.woff2") format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 /* vietnamese */
@@ -1082,7 +1082,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/d45c7b29-3a28-429d-881a-1dd3abed3270.woff2") format('woff2');
+  src: url("/fonts/76492347-dfef-4bd1-a58e-b3dac68aa2c7.woff2") format('woff2');
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
@@ -1091,7 +1091,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/2d5e3e89-d2f6-43ed-9e5b-754f15e0337e.woff2") format('woff2');
+  src: url("/fonts/9bec2f3d-d3ee-4d32-b4ba-874a4a3514e2.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -1100,7 +1100,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/c9436ce6-697d-4464-9dbc-3fec723a767e.woff2") format('woff2');
+  src: url("/fonts/5c67579b-a6d9-4244-9529-e0ba1a716c5c.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* cyrillic-ext */
@@ -1109,7 +1109,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("/fonts/f970553f-4ff8-4331-a64e-acfd5937143c.woff2") format('woff2');
+  src: url("/fonts/55aca268-db3b-4748-bb10-e7b15a07a0d6.woff2") format('woff2');
   unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
 }
 /* cyrillic */
@@ -1118,7 +1118,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("/fonts/78ca0485-fe21-448c-adb8-ce9e8ac45026.woff2") format('woff2');
+  src: url("/fonts/aa58abc3-ec1e-4090-9d6f-030bbb7be1fa.woff2") format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 /* vietnamese */
@@ -1127,7 +1127,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("/fonts/d45c7b29-3a28-429d-881a-1dd3abed3270.woff2") format('woff2');
+  src: url("/fonts/76492347-dfef-4bd1-a58e-b3dac68aa2c7.woff2") format('woff2');
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
 }
 /* latin-ext */
@@ -1136,7 +1136,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("/fonts/2d5e3e89-d2f6-43ed-9e5b-754f15e0337e.woff2") format('woff2');
+  src: url("/fonts/9bec2f3d-d3ee-4d32-b4ba-874a4a3514e2.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -1145,7 +1145,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 700;
   font-display: swap;
-  src: url("/fonts/c9436ce6-697d-4464-9dbc-3fec723a767e.woff2") format('woff2');
+  src: url("/fonts/5c67579b-a6d9-4244-9529-e0ba1a716c5c.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* devanagari */
@@ -1154,7 +1154,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/fd292473-470c-4236-9afa-c824d813045b.woff2") format('woff2');
+  src: url("/fonts/19d01e9b-ee55-413e-baad-1eedec3beea9.woff2") format('woff2');
   unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
 }
 /* latin-ext */
@@ -1163,7 +1163,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/562eb634-c43e-4414-9678-ca2fbc59351c.woff2") format('woff2');
+  src: url("/fonts/a0fa4b95-70fc-4734-85bd-75bb1893de0d.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -1172,7 +1172,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 400;
   font-display: swap;
-  src: url("/fonts/78e3bb04-711c-43a7-bf68-b274dd2bef1f.woff2") format('woff2');
+  src: url("/fonts/85481940-ad6b-417e-a5b5-0ffcba5c1800.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* devanagari */
@@ -1181,7 +1181,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/955d39e5-138e-466e-b319-a0dbc8a8718c.woff2") format('woff2');
+  src: url("/fonts/e7a63e3a-5839-4518-947d-2225d78e0f8c.woff2") format('woff2');
   unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
 }
 /* latin-ext */
@@ -1190,7 +1190,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/7987b3e8-0c83-4ac3-8d80-c45ba6b06469.woff2") format('woff2');
+  src: url("/fonts/5524f78b-46c1-4185-8035-3182cfd50366.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -1199,7 +1199,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 500;
   font-display: swap;
-  src: url("/fonts/543ba157-f41d-4acc-97bc-cef10215ebb4.woff2") format('woff2');
+  src: url("/fonts/5483f584-d5d6-40a1-91b5-d0b26ad04813.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 /* devanagari */
@@ -1208,7 +1208,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/791c9270-4bd0-4163-bee4-3549d519df18.woff2") format('woff2');
+  src: url("/fonts/35cede69-ad59-4ab3-9873-5a0b0bd95241.woff2") format('woff2');
   unicode-range: U+0900-097F, U+1CD0-1CF4, U+1CF7-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B0A;
 }
 /* latin-ext */
@@ -1217,7 +1217,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/c97af8e8-5d36-4abd-a91f-26e39d1a5c83.woff2") format('woff2');
+  src: url("/fonts/a048aeea-84dc-4cc0-8a12-8246bc24bb8b.woff2") format('woff2');
   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 /* latin */
@@ -1226,7 +1226,7 @@ a:hover { color: var(--primary); }
   font-style: normal;
   font-weight: 600;
   font-display: swap;
-  src: url("/fonts/50618f3a-d073-45f8-a090-423f6071ae53.woff2") format('woff2');
+  src: url("/fonts/16eec176-d93b-470c-9ba2-30c3513df461.woff2") format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -1235,9 +1235,9 @@ a:hover { color: var(--primary); }
 /**/
 /**/
 /* ============================================================
-   DeveloperOS™ UI — COLOR
+   DeveloperOS™ UI: COLOR
    Dark mode · single blue accent. Never hardcode a hex outside
-   this file. The level colours (lvl-1..5) are FUNCTIONAL — they
+   this file. The level colours (lvl-1..5) are FUNCTIONAL: they
    encode programme level 1–5 and are never decorative.
    ============================================================ */
 :root {
@@ -1275,7 +1275,7 @@ a:hover { color: var(--primary); }
 
   /* ---------- functional colour ONLY (never decorative) ----------
      Levels 0–5 of the DeveloperOS™ programme. Do not introduce
-     new hues for anything else — tint the blue instead. */
+     new hues for anything else: tint the blue instead. */
   --lvl-0: #94a3b8;
   --lvl-1: #ef4444;
   --lvl-2: #f59e0b;
@@ -1297,7 +1297,7 @@ a:hover { color: var(--primary); }
 /**/
 /**/
 /* ============================================================
-   DeveloperOS™ UI — TYPE
+   DeveloperOS™ UI: TYPE
    Montserrat titles over Poppins body. Titles carry the paired
    tracking. All numbers use tabular-nums (set per-component).
    ============================================================ */
@@ -1306,7 +1306,7 @@ a:hover { color: var(--primary); }
   --font-body:  "Poppins",    system-ui, -apple-system, sans-serif;
   --font-mono:  "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  /* type scale — titles use --font-title + the paired tracking */
+  /* type scale: titles use --font-title + the paired tracking */
   --fs-display: 40px;  --tr-display: -0.03em;  /* big figures */
   --fs-h1:      26px;  --tr-h1:      -0.02em;
   --fs-h2:      21px;  --tr-h2:      -0.02em;
@@ -1322,7 +1322,7 @@ a:hover { color: var(--primary); }
 /**/
 /**/
 /* ============================================================
-   DeveloperOS™ UI — SPACE & SHAPE
+   DeveloperOS™ UI: SPACE & SHAPE
    Radii 16 / 12 / 9. Panel padding 22×26. Grid gaps 16–18.
    Use ONLY the spacing scale below.
    ============================================================ */
@@ -1350,7 +1350,7 @@ a:hover { color: var(--primary); }
 /**/
 /**/
 /* ============================================================
-   DeveloperOS™ UI — ELEVATION & MOTION
+   DeveloperOS™ UI: ELEVATION & MOTION
    One shadow. Minimal motion: 0.15–0.18s ease for hover,
    0.5s cubic-bezier for a value changing. No bounce, scale, glow.
    ============================================================ */
@@ -1369,7 +1369,7 @@ a:hover { color: var(--primary); }
 /**/
 /**/
 /* ============================================================
-   DeveloperOS™ UI — RESET + BASE
+   DeveloperOS™ UI: RESET + BASE
    ============================================================ */
 * { box-sizing: border-box; }
 
@@ -1404,7 +1404,7 @@ a:hover { color: var(--primary); }
 /**/
 /**/
 /* ============================================================
-   DeveloperOS™ UI — PRIMITIVE UTILITY LAYER (.dos-*)
+   DeveloperOS™ UI: PRIMITIVE UTILITY LAYER (.dos-*)
    The class layer the React components render into, and that
    plain-HTML consumers can use directly. Structure only —
    every value comes from the token files.
@@ -1418,7 +1418,7 @@ a:hover { color: var(--primary); }
   --border-accent:       color-mix(in srgb, var(--primary-light) 30%, transparent);
 }
 
-/* ---------- SHELL — the signature background. Every page gets this. ---------- */
+/* ---------- SHELL: the signature background. Every page gets this. ---------- */
 .dos-shell { position: relative; min-height: 100vh; }
 .dos-shell::before {
   content: "";
@@ -1441,7 +1441,7 @@ a:hover { color: var(--primary); }
 .dos-embed { padding: 0; max-width: none; min-height: 0; }
 .dos-embed.dos-shell::before { display: none; }
 
-/* ---------- PAGE HEAD — eyebrow / title / subtitle. Always this order. ---------- */
+/* ---------- PAGE HEAD: eyebrow / title / subtitle. Always this order. ---------- */
 .dos-pagehead { margin-bottom: var(--s-6); }
 .dos-eyebrow {
   font-size: var(--fs-xs);
@@ -1463,10 +1463,10 @@ a:hover { color: var(--primary); }
   color: var(--text-muted);
   font-size: var(--fs-sm);
   margin: 7px 0 0;
-  max-width: 640px;  /* measure cap — never let prose run full width */
+  max-width: 640px;  /* measure cap: never let prose run full width */
 }
 
-/* ---------- PANEL — the base container ---------- */
+/* ---------- PANEL: the base container ---------- */
 .dos-panel {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -1499,7 +1499,7 @@ a:hover { color: var(--primary); }
 .dos-row:last-child { border-bottom: none; }
 .dos-row:hover { background: var(--surface-hover); }
 
-/* ---------- CARD — the hover-lift variant ---------- */
+/* ---------- CARD: the hover-lift variant ---------- */
 .dos-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -1522,7 +1522,7 @@ a:hover { color: var(--primary); }
   transform: translateY(-2px);   /* 2px. Never more. */
 }
 
-/* ---------- ICON TILE — soft accent square. 28 / 34 / 46. ---------- */
+/* ---------- ICON TILE: soft accent square. 28 / 34 / 46. ---------- */
 .dos-icontile {
   flex-shrink: 0;
   width: 34px; height: 34px;
@@ -1538,7 +1538,7 @@ a:hover { color: var(--primary); }
 .dos-icontile--sm svg { width: 14px; height: 14px; }
 .dos-icontile--lg { width: 46px; height: 46px; border-radius: 13px; }
 .dos-icontile--lg svg { width: 22px; height: 22px; }
-/* level-tinted tiles — functional only */
+/* level-tinted tiles: functional only */
 .dos-icontile--1 { background: rgba(239,68,68,0.14);  border-color: rgba(239,68,68,0.30);  color: #fca5a5; }
 .dos-icontile--2 { background: rgba(245,158,11,0.14); border-color: rgba(245,158,11,0.30); color: #fcd34d; }
 .dos-icontile--3 { background: rgba(234,179,8,0.14);  border-color: rgba(234,179,8,0.30);  color: #fde047; }
@@ -1656,7 +1656,7 @@ a:hover { color: var(--primary); }
   box-shadow: var(--input-focus-ring);
 }
 
-/* ---------- PROGRESS — bar + ring ---------- */
+/* ---------- PROGRESS: bar + ring ---------- */
 .dos-bar {
   height: 6px;
   border-radius: 6px;
@@ -1698,7 +1698,7 @@ a:hover { color: var(--primary); }
 .dos-ring.complete .dos-ring-fill { stroke: var(--done); }
 .dos-ring.complete .dos-ring-text { color: var(--done); }
 
-/* ---------- FIGURE — big number stat ---------- */
+/* ---------- FIGURE: big number stat ---------- */
 .dos-figure { display: flex; align-items: baseline; gap: var(--s-3); flex-wrap: wrap; }
 .dos-figure-num {
   font-family: var(--font-title);
@@ -1726,7 +1726,7 @@ a:hover { color: var(--primary); }
   padding: 4px 11px;
 }
 
-/* ---------- COLLAPSE — grid-template-rows technique ---------- */
+/* ---------- COLLAPSE: grid-template-rows technique ---------- */
 .dos-collapse {
   display: grid;
   grid-template-rows: 1fr;
@@ -1788,14 +1788,14 @@ a:hover { color: var(--primary); }
 }
 .dos-banner svg { width: 18px; height: 18px; flex-shrink: 0; }
 
-/* ---------- DENSITY — one modifier, applied at the shell ---------- */
+/* ---------- DENSITY: one modifier, applied at the shell ---------- */
 .dos-compact .dos-panel { padding: var(--s-4) var(--s-5); }
 .dos-compact .dos-row   { padding: 13px var(--s-5); }
 .dos-compact .dos-card  { padding: var(--s-4); }
 .dos-compact .dos-grid  { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--s-3); }
 .dos-compact .dos-figure-num { font-size: 34px; }
 
-/* ---------- RESPONSIVE — two breakpoints only ---------- */
+/* ---------- RESPONSIVE: two breakpoints only ---------- */
 @media (max-width: 900px) {
   .dos-wrap { padding: var(--s-8) var(--s-5) 56px; }
   .dos-grid { grid-template-columns: 1fr; }
@@ -1817,19 +1817,325 @@ a:hover { color: var(--primary); }
     a { color: var(--primary-light); text-decoration: none; }
     a:hover { color: var(--text-strong); }
     @keyframes beacon { 0% { transform: scale(1); opacity: .7; } 70% { transform: scale(3.2); opacity: 0; } 100% { transform: scale(3.2); opacity: 0; } }
+    @keyframes wireGrid { from { background-position: 0 0, 0 0; } to { background-position: 12px 12px, 12px 12px; } }
+    @keyframes heroTilt { 0%, 100% { transform: rotate(-7deg); } 50% { transform: rotate(5deg); } }
+    @keyframes heroBob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
     @keyframes beaconCore { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
   
-/* hero intro — centered once the profile card stacks below it */
-@media (max-width: 959px) {
-  .hero-intro { text-align: center; padding-inline: clamp(8px, 4vw, 32px); }
-  .hero-card {
-    margin-inline: auto;
-    padding-left: clamp(28px, 7vw, 44px) !important;
-    padding-right: clamp(28px, 7vw, 44px) !important;
-  }
-  .hero-intro-eyebrow,
-  .hero-intro-actions { justify-content: center; }
-  .hero-intro-text { margin-left: auto !important; margin-right: auto !important; }
+/* thai */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/385b3b5d-16fa-4002-bbdb-7fcc51ebe6f8.woff2") format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/d47b7747-6129-4027-b7c3-c68a196013f4.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/767be80c-1f88-4528-b61d-620f30c6cf95.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/3e96ebeb-1baf-4b04-8968-bebe123d60a9.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* thai */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/ff65abba-de45-4c99-b565-efadce2920ec.woff2") format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/6792c5f4-5b65-48c4-b8a5-c133ab97be94.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/48157c6f-db4d-4aad-8057-c84d85103dff.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/e2d9cc26-b6c1-406f-8998-6f89bedc2d96.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* thai */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/f8fdcdd8-77c2-4ae2-aa1e-1ce08fc4fb5d.woff2") format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/7277215a-1181-4ed4-a3d2-05f28138bb21.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/a8c97bd9-bf1c-4ba2-86c6-893a30a5f3a4.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/5d0035b1-1205-436a-b8ad-15a12299f639.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* thai */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/bb8c10e9-dd93-47e0-882f-40cacf8f6755.woff2") format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/8d83a6db-7f31-484d-a401-5ff8108ae0eb.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/7c4762b6-0523-43e6-8825-b68d430a3466.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/364a0f08-2efb-4a7f-8963-26c50a12680a.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* thai */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/45142e72-517c-4b63-acfe-2c5532a02f6a.woff2") format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/dafb2427-9386-4da6-a1e4-780ecb0c50e6.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/c2926c94-cd64-4268-bc90-85012eb4f079.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Chakra Petch';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/68678495-4bfe-4e17-a873-3584a75bd7ff.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/f2a36382-9e49-4514-ba9e-d083210132b3.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/c9dfaf6b-c23d-43c5-a8b3-bb1e9d64cf6e.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/f2a36382-9e49-4514-ba9e-d083210132b3.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/c9dfaf6b-c23d-43c5-a8b3-bb1e9d64cf6e.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/f2a36382-9e49-4514-ba9e-d083210132b3.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Sora';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/c9dfaf6b-c23d-43c5-a8b3-bb1e9d64cf6e.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/533842bc-74f3-4891-911b-95b450b7ab82.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/59100723-60ab-4d84-ad50-e0def55788c4.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/a05483a6-884b-4ef5-ae53-1607ab5e64dd.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/533842bc-74f3-4891-911b-95b450b7ab82.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/59100723-60ab-4d84-ad50-e0def55788c4.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/a05483a6-884b-4ef5-ae53-1607ab5e64dd.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/533842bc-74f3-4891-911b-95b450b7ab82.woff2") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/59100723-60ab-4d84-ad50-e0def55788c4.woff2") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Space Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/a05483a6-884b-4ef5-ae53-1607ab5e64dd.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 /* hover / focus states */
@@ -1838,35 +2144,28 @@ a:hover { color: var(--primary); }
 .h2:hover{color: var(--text-strong) !important}
 .h3:hover{color: var(--text-strong) !important}
 .h4:hover{color: var(--text-strong) !important}
-.h5:hover{color: var(--text-strong) !important}
+.h5:hover{background-color: rgba(var(--acc-rgb), 0.24) !important}
 .h6:hover{color: var(--text-strong) !important}
 .h7:hover{color: var(--text-strong) !important}
 .h8:hover{color: var(--text-strong) !important}
 .h9:hover{color: var(--text-strong) !important}
-.h10:hover{transform: translateY(-2px) !important;border-color: rgba(var(--acc-rgb), 0.3) !important}
-.h11:hover{transform: translateY(-2px) !important;border-color: rgba(var(--acc-rgb), 0.3) !important}
+.h10:hover{color: var(--text-strong) !important}
+.h11:hover{color: var(--primary-light) !important}
 .h12:hover{transform: translateY(-2px) !important;border-color: rgba(var(--acc-rgb), 0.3) !important}
 .h13:hover{transform: translateY(-2px) !important;border-color: rgba(var(--acc-rgb), 0.3) !important}
-.h14:hover{background: rgba(var(--acc-rgb), 0.28) !important}
-.h15:focus-within{border-style: solid !important;border-color: var(--primary) !important}
-.h16:hover{transform: translateY(-2px) !important;border-color: rgba(var(--acc-rgb), 0.3) !important}
-.h17:focus{border-color: var(--primary) !important;box-shadow: var(--input-focus-ring) !important;background: var(--input-bg-focus) !important}
+.h14:hover{transform: translateY(-2px) !important;border-color: rgba(var(--acc-rgb), 0.3) !important}
+.h15:hover{transform: translateY(-2px) !important;border-color: rgba(var(--acc-rgb), 0.3) !important}
+.h16:hover{background: rgba(var(--acc-rgb), 0.28) !important}
+.h17:focus-within{border-style: solid !important;border-color: var(--primary) !important}
 .h18:focus{border-color: var(--primary) !important;box-shadow: var(--input-focus-ring) !important;background: var(--input-bg-focus) !important}
 .h19:focus{border-color: var(--primary) !important;box-shadow: var(--input-focus-ring) !important;background: var(--input-bg-focus) !important}
+.h20:focus{border-color: var(--primary) !important;box-shadow: var(--input-focus-ring) !important;background: var(--input-bg-focus) !important}
 
-/* education cards + certification chips — hover */
-.edu-card { transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease; }
-.edu-card:hover {
-  transform: translateY(-2px);
-  border-color: rgba(var(--acc-rgb), 0.3) !important;
-}
-.cert-chip { transition: transform .15s ease, border-color .15s ease, background .15s ease, color .15s ease; }
-.cert-chip:hover {
-  transform: translateY(-2px);
-  border-color: rgba(var(--acc-rgb), 0.35) !important;
-  background: rgba(var(--acc-rgb), 0.08) !important;
-  color: var(--text-strong) !important;
-}
+/* ---- light motion ---- */
+/* the animated grid behind cards only moves while the card is hovered */
+div[style*="wireGrid"] { animation-play-state: paused !important; }
+*:hover > div[style*="wireGrid"] { animation-play-state: running !important; }
+@media (hover: none) { div[style*="wireGrid"] { animation: none !important; } }
 @media (prefers-reduced-motion: reduce) {
-  .edu-card:hover, .cert-chip:hover { transform: none; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
